@@ -15,3 +15,10 @@ export const todo = [
         kesz: true
     }
 ]
+
+/*
+1. A listát helyezd el az adatok.js fájlban!
+2. Írj megjelenít metódust, mely megjeleníti a teendőket egy felsorolásban. 
+(ul/li /span tagekben). Az elvégzett feladatok meleltt pipa legyen, a nem elvégzettek mellett felkiáltójel.
+Esetleg a háttérszínük is lehet eltérő.
+*/

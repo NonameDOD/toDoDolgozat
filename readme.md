@@ -30,35 +30,3 @@ Bónusz feladatok:
 
 A listában jelenjen meg a prioritás is egy külön értékként a többi információ mellett! (sőt a sorok színezés is mehet ezen érték szerint) 
 
-<main>
-
-<header>
-      <h1>TODO</h1>
-</header>
-
-<section>
-
-      <button>Kész </button>
-
-      <button>Nincs kész</button>
-
-      <button>Összes</button>
-</section>
-
-
-<article>
-
-<ul>
-
-</ul>
-
-
-</article>
-
-
-
-<footer>
-<p>&copy; Saját név</p>
-</footer>
-
-</main>
