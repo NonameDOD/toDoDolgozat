@@ -11,21 +11,16 @@ export function szures(lista) {
         megjelenit(lista);
     })
     kesz.addEventListener("click", function () {
-        lista.sort(function (a, b) {
-            return a.kesz > b.kesz ? -1 : +1;
-        }); 
-        /*
-        lista.filter(function (a) {
+        const l = lista.filter(function (a) {
             return a.kesz == true;
         })
-        */
-        megjelenit(lista);
+        megjelenit(l);
     })
     nincsKesz.addEventListener("click", function () {
-        lista.sort(function (a, b) {
-            return a.kesz < b.kesz ? -1 : +1;
+        const l2 = lista.filter(function (a) {
+            return a.kesz == false;
         });
-        megjelenit(lista);
+        megjelenit(l2);
     })
 }
 
